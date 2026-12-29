@@ -82,13 +82,8 @@ button{font:inherit}
 .ui-item.is-active .ui-item-name{color:#FFFFFF}
 .ui-item-role{display:block;font-size:11px;line-height:1.5;color:var(--rail-role);padding-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ui-item.is-active .ui-item-role{color:#A7B8CE}
-.ui-item.is-pending{cursor:default;opacity:.46}
-.ui-item.is-pending:hover{background:transparent}
 .ui-chip{display:inline-block;flex:0 0 auto;background:var(--blue-soft);border-radius:3px;font-size:10px;font-weight:700;letter-spacing:.04em;color:var(--blue);padding:2px 7px;font-variant-numeric:tabular-nums}
-.ui-chip.is-plan{background:transparent;border:1px solid #2C3D57;color:var(--rail-muted)}
-.ui-chip.is-muted{background:transparent;border:1px solid var(--rail-line-2);color:#63758E}
 .ui-chip.is-red{background:rgba(255,100,105,.15);color:var(--red-rail)}
-.ui-group{font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rail-faint);padding:20px 14px 6px}
 .ui-rail-foot{margin-top:auto;padding:16px 22px 22px max(22px,env(safe-area-inset-left,0px));border-top:1px solid var(--rail-line);font-size:10.5px;line-height:1.8;color:#63758E}
 .ui-main{flex:1 1 auto;min-width:0;background:var(--stage)}
 .ui-stage{padding:30px max(20px,env(safe-area-inset-right,0px)) 60px max(20px,env(safe-area-inset-left,0px))}
@@ -619,7 +614,7 @@ b .term{font-weight:inherit}
   .ui-list{flex-direction:row;overflow-x:auto;padding:12px max(16px,env(safe-area-inset-right,0px)) 14px max(16px,env(safe-area-inset-left,0px));gap:8px;scrollbar-width:thin}
   .ui-item{width:auto;flex:0 0 auto;min-width:184px;max-width:230px;border-left:0;border-bottom:2px solid transparent;border-radius:6px}
   .ui-item.is-active{border-left:0;border-bottom-color:var(--blue)}
-  .ui-group,.ui-rail-foot{display:none}
+  .ui-rail-foot{display:none}
 }
 @media only screen and (max-width:620px){
   .ui-stage,.ui-stage.is-slide{padding:16px max(16px,env(safe-area-inset-right,0px)) 28px max(16px,env(safe-area-inset-left,0px))}
@@ -749,21 +744,8 @@ b .term{font-weight:inherit}
       <button type="button" class="ui-item" id="tab-getgift" aria-controls="panel-summary"><span class="ui-item-top"><span class="ui-item-name">Get the gift scenario</span><span class="ui-chip is-ok" aria-hidden="true">✓</span></span><span class="ui-item-role">Siti keeps the money in for 30 days</span></button>
       <button type="button" class="ui-item" id="tab-nogift" aria-controls="panel-summary"><span class="ui-item-top"><span class="ui-item-name">Cannot get the gift scenario</span><span class="ui-chip is-red" aria-hidden="true">✕</span></span><span class="ui-item-role">Ben withdraws too early</span></button>
       <button type="button" class="ui-item" id="tab-merchdata" aria-controls="panel-summary"><span class="ui-item-top"><span class="ui-item-name">Merchandise redemption data</span><span class="ui-chip">Data</span></span><span class="ui-item-role">Our top 5 merch in 2025</span></button>
-      <div class="ui-group">Start here</div>
-      <button type="button" class="ui-item is-pending" id="tab-p01" aria-disabled="true"><span class="ui-item-top"><span class="ui-item-name">01 What the campaign is</span><span class="ui-chip is-muted">Facts</span></span><span class="ui-item-role">Tiers, gifts and who it's for</span></button>
-      <button type="button" class="ui-item is-pending" id="tab-p02" aria-disabled="true"><span class="ui-item-top"><span class="ui-item-name">02 Markets</span><span class="ui-chip is-muted">Facts</span></span><span class="ui-item-role">One tab per market, with its IBs</span></button>
-      <div class="ui-group">Run it</div>
-      <button type="button" class="ui-item is-pending" id="tab-p03" aria-disabled="true"><span class="ui-item-top"><span class="ui-item-name">03 How clients qualify</span><span class="ui-chip is-plan">Plan</span></span><span class="ui-item-role">No claim and no AM case needed</span></button>
-      <button type="button" class="ui-item is-pending" id="tab-p04" aria-disabled="true"><span class="ui-item-top"><span class="ui-item-name">04 BO's check</span><span class="ui-chip is-plan">Plan</span></span><span class="ui-item-role">Once a month, all clients in one go</span></button>
-      <div class="ui-group">Deliver it</div>
-      <button type="button" class="ui-item is-pending" id="tab-p05" aria-disabled="true"><span class="ui-item-top"><span class="ui-item-name">05 The gifts</span><span class="ui-chip is-muted">Facts</span></span><span class="ui-item-role">5 gifts, stock and logos</span></button>
-      <button type="button" class="ui-item is-pending" id="tab-p06" aria-disabled="true"><span class="ui-item-top"><span class="ui-item-name">06 Delivery</span><span class="ui-chip is-muted">Facts</span></span><span class="ui-item-role">The AM sends the address, OP ships</span></button>
-      <div class="ui-group">Keep it right</div>
-      <button type="button" class="ui-item is-pending" id="tab-p07" aria-disabled="true"><span class="ui-item-top"><span class="ui-item-name">07 Rules and limits</span><span class="ui-chip is-plan">Plan</span></span><span class="ui-item-role">One set per client, not guaranteed</span></button>
-      <button type="button" class="ui-item is-pending" id="tab-p08" aria-disabled="true"><span class="ui-item-top"><span class="ui-item-name">08 Who does what</span><span class="ui-chip is-plan">Plan</span></span><span class="ui-item-role">Owners and contacts for every step</span></button>
-      <button type="button" class="ui-item is-pending" id="tab-p09" aria-disabled="true"><span class="ui-item-top"><span class="ui-item-name">09 FAQ</span><span class="ui-chip is-muted">Facts</span></span><span class="ui-item-role">Quick answers and terms we use</span></button>
     </nav>
-    <div class="ui-rail-foot">Internal · How the IB merch campaign works, end to end.<br>Greyed tabs come next, one at a time.</div>
+    <div class="ui-rail-foot">Internal · How the IB merch campaign works, end to end.</div>
   </aside>
 
   <main class="ui-main">
@@ -1592,15 +1574,8 @@ function entrance(){
   setTimeout(startComet,140+NODES.length*42+500);
 }
 
-/* tabs that come next */
+/* the small message at the bottom of the screen */
 var toast=$('toast'), toastT=null;
-Array.prototype.forEach.call(document.querySelectorAll('.ui-item.is-pending'),function(b){
-  b.addEventListener('click',function(){
-    toast.textContent='This tab comes next. We build one tab at a time.';
-    toast.hidden=false; clearTimeout(toastT);
-    toastT=setTimeout(function(){ toast.hidden=true; },2400);
-  });
-});
 
 /* ---------- one slide per stage, under the full journey ---------- */
 /* the stage slides come next, one at a time: add one entry per slide here, for example
@@ -1689,7 +1664,7 @@ STG.forEach(function(s){
   GROUP.push(JUMP.length-1);
 });
 
-/* the stage slides come next: show them greyed out in the jump bar, like the tabs */
+/* the stage slides come next: show them greyed out in the jump bar */
 if(!STG.length) [1,2,3,4,5].forEach(function(m){ JUMP.push({label:m+' '+STAGE[m],n:m,pending:1}); });
 
 /* jump to a slide, and show which one is on screen */
